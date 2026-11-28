@@ -1,7 +1,10 @@
 # Поставь блок под собой: /wooncases setblock prefixcase ENDER_CHEST
-# Название отображается над каждым зарегистрированным блоком.
-menu: prefixcase
+# У каждого кейса должен быть свой блок, title, menu и список rewards.
 open-menu-command: "dm open %menu% %player%"
+
+hologram:
+  prompt: "<white>Нажмите, чтобы открыть</white>"
+  keys-line: "<gray><italic>Доступно ключей — смотри в меню</italic></gray>"
 
 reward-display:
   punisher: "<gradient:#ff2020:#8b0000>Каратель</gradient>"
@@ -17,7 +20,7 @@ opening:
 
 cases:
   prefixcase:
-    title: "<gradient:#ff69b4:#ff2020><bold>Кейс с Префиксами</bold></gradient>"
+    title: "<gradient:#ff69b4:#ff1493><bold>Кейс титулов</bold></gradient>"
     menu: prefixcase
     rewards:
       - punisher
