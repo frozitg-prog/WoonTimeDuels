@@ -13,7 +13,7 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - name: Build both plugins
+      - name: Build all plugins
         run: mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
@@ -24,4 +24,9 @@ jobs:
         with:
           name: WoonCases-1.0.0
           path: WoonCases/target/WoonCases-1.0.0.jar
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WoonHealth-1.0.0
+          path: WoonHealth/target/WoonHealth-1.0.0.jar
           if-no-files-found: error
