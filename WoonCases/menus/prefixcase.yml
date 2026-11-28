@@ -1,0 +1,91 @@
+menu_title: '&#ff69b4&l✦ &#f58acb&lК&#eb7fd0&lЕ&#e174d5&lЙ&#d769da&lС &#cd5edf&lТ&#c353e4&lИ&#b948e9&lТ&#af3def&lУ&#a532f4&lЛ&#9b27f9&lО&#8743ff&lВ &#ff69b4&l✦'
+open_command:
+  - prefixcase
+size: 27
+update_interval: 1
+items:
+  border:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+      - 18-26
+    display_name: ' '
+
+  filler:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+      - 0-8
+      - 9
+      - 17
+    display_name: ' '
+
+  punisher:
+    material: NAME_TAG
+    slot: 10
+    update: true
+    display_name: '&#ff4f5e&l✦ КАРАТЕЛЬ'
+    lore:
+      - ''
+      - '&#ff8a9bТитул из этого кейса'
+      - '&#ff8a9bСтатус: %wooncases_has_prefixcase_punisher%'
+      - ''
+      - '&#ffcc66Нажми, чтобы открыть кейс'
+    left_click_commands:
+      - '[player] case open prefixcase'
+    right_click_commands:
+      - '[player] case open prefixcase'
+
+  invincible:
+    material: NAME_TAG
+    slot: 13
+    update: true
+    display_name: '&#ff69b4&l✦ НЕПОБЕДИМ'
+    lore:
+      - ''
+      - '&#f58acbТитул из этого кейса'
+      - '&#f58acbСтатус: %wooncases_has_prefixcase_invincible%'
+      - ''
+      - '&#ffcc66Нажми, чтобы открыть кейс'
+    left_click_commands:
+      - '[player] case open prefixcase'
+    right_click_commands:
+      - '[player] case open prefixcase'
+
+  king:
+    material: NAME_TAG
+    slot: 16
+    update: true
+    display_name: '&#8743ff&l✦ КОРОЛЬ'
+    lore:
+      - ''
+      - '&#a58affТитул из этого кейса'
+      - '&#a58affСтатус: %wooncases_has_prefixcase_king%'
+      - ''
+      - '&#ffcc66Нажми, чтобы открыть кейс'
+    left_click_commands:
+      - '[player] case open prefixcase'
+    right_click_commands:
+      - '[player] case open prefixcase'
+
+  close:
+    material: FEATHER
+    slot: 22
+    display_name: '&#ff7777&l✖ ЗАКРЫТЬ'
+    lore:
+      - ''
+      - '&#ffaaaaНажми, чтобы закрыть меню'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'
+
+  keys:
+    material: NETHER_STAR
+    slot: 26
+    update: true
+    display_name: '&#ffcc66&l✦ ТВОИ КЛЮЧИ'
+    lore:
+      - ''
+      - '&#ffe0a6Ключей от этого кейса:'
+      - '&#ffcc66&l%wooncases_keys_prefixcase%'
+      - ''
+      - '&#aaaaaaКлюч расходуется при открытии'
