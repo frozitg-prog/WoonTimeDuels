@@ -326,8 +326,16 @@ public final class WoonCases extends JavaPlugin implements Listener, CommandExec
 
     private boolean hasTitle(Player player, String reward) {
         Plugin prefixes = Bukkit.getPluginManager().getPlugin("WoonPrefixes");
-        if (prefixes instanceof ru.woontime.prefixes.WoonPrefixes wp) return wp.owns(player.getUniqueId(), reward);
-        return false;
+        if (prefixes == null) return false;
+        try {
+            Object result = prefixes.getClass()
+                    .getMethod("owns", UUID.class, String.class)
+                    .invoke(prefixes, player.getUniqueId(), reward);
+            return result instanceof Boolean value && value;
+        } catch (ReflectiveOperationException ex) {
+            getLogger().warning("Не удалось проверить владение титулом " + reward + ": " + ex.getMessage());
+            return false;
+        }
     }
 
     private void beginOpening(Player p, String id, Location loc) {
