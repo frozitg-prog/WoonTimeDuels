@@ -1,0 +1,6 @@
+name: WoonHealth
+version: 1.0.0
+main: ru.woontime.health.WoonHealth
+api-version: '1.21'
+description: Показывает здоровье и поглощение игроков под ником.
+author: frozitg-prog
