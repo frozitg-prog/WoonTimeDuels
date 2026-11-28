@@ -2,14 +2,14 @@ name: WoonCases
 version: 1.0.0
 main: ru.woontime.cases.WoonCases
 api-version: '1.21'
-softdepend: [DeluxeMenus, WoonPrefixes]
+softdepend: [DeluxeMenus, WoonPrefixes, PlaceholderAPI]
 commands:
   wooncases:
-    description: Управление кейсами
-    usage: /wooncases <setblock|remove|reload>
+    description: Управление кейсами и ключами
+    usage: /wooncases <setblock|remove|key|reload>
     aliases: [wc]
   case:
-    description: Открыть выбранный кейс рядом с блоком
+    description: Открыть кейс рядом с блоком
     usage: /case open <id>
 permissions:
   wooncases.admin:
